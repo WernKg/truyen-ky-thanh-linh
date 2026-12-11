@@ -1,0 +1,17 @@
+{
+  "name": "Truyền Kỳ Thánh Linh",
+  "short_name": "Thánh Linh",
+  "description": "Tiểu thuyết Tiên Hiệp thuần Việt Truyền Kỳ Thánh Linh & Thư Viện Tiên Vực",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5F2EB",
+  "theme_color": "#8C2D19",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/cover.jpg",
+      "sizes": "640x960",
+      "type": "image/jpeg"
+    }
+  ]
+}
