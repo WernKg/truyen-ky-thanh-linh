@@ -4,6 +4,7 @@
   const CATALOG = window.TTTL_CATALOG;
   window.TTTL_PARTS = window.TTTL_PARTS || {};
   const STORAGE_KEY = "tttl_reader_state_v1";
+  const ASSET_VERSION = "20261211";
 
   const DEFAULT_SETTINGS = {
     theme: "paper",
@@ -122,7 +123,7 @@
     }
     if (!pendingParts[partNum]) {
       const pad = String(partNum).padStart(2, "0");
-      pendingParts[partNum] = loadScriptOnce("data/parts/part-" + pad + ".js").then(
+      pendingParts[partNum] = loadScriptOnce("data/parts/part-" + pad + ".js?v=" + ASSET_VERSION).then(
         () => window.TTTL_PARTS[partNum]
       );
     }
@@ -134,7 +135,7 @@
       return Promise.resolve(window.TTTL_LORE);
     }
     if (!pendingLore) {
-      pendingLore = loadScriptOnce("data/lore-data.js").then(() => window.TTTL_LORE);
+      pendingLore = loadScriptOnce("data/lore-data.js?v=" + ASSET_VERSION).then(() => window.TTTL_LORE);
     }
     return pendingLore;
   }
