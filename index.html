@@ -6,14 +6,14 @@
   <meta name="theme-color" content="#8C2D19">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Thánh Linh Thư Viện">
-  <title>Thánh Linh Thư Viện — Truyền Kỳ Thánh Linh &amp; Vũ Trụ Tiên Hiệp</title>
+  <title>Thánh Linh Thư Viện — Cổng Đọc Tiểu Thuyết Tiên Hiệp Thuần Việt</title>
   <link rel="manifest" href="manifest.json">
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261211">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261217b">
   <link rel="apple-touch-icon" href="assets/cover.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=20261211">
+  <link rel="stylesheet" href="assets/style.css?v=20261217b">
 </head>
 <body>
   <div id="read-progress" class="read-progress" aria-hidden="true"></div>
@@ -21,21 +21,21 @@
   <header class="site-header" id="site-header">
     <div class="header-inner">
       <a href="#/" class="brand" title="Về Trang Chủ Thánh Linh Thư Viện">
-        <img src="assets/logo.svg?v=20261211" alt="Thánh Linh Thư Viện" class="brand-logo-img">
+        <img src="assets/logo.svg?v=20261217b" alt="Thánh Linh Thư Viện" class="brand-logo-img">
       </a>
 
       <nav class="main-nav" aria-label="Điều hướng chính">
         <a href="#/" class="nav-link" data-nav="portal">Trang Chủ</a>
-        <a href="#/truyen/truyen-ky-thanh-linh" class="nav-link" data-nav="novel">Truyền Kỳ Thánh Linh</a>
-        <a href="#/doc/1" class="nav-link" id="nav-continue" data-nav="read">Đọc Tiếp</a>
-        <a href="#/sap-ra-mat" class="nav-link" data-nav="upcoming">Sắp Ra Mắt</a>
-        <a href="#/thu-vien/00" class="nav-link" data-nav="lore">Thư Viện 00–07</a>
+        <a href="#/kho-truyen" class="nav-link" data-nav="library">Kho Truyện</a>
+        <a href="#/thu-vien/00" class="nav-link" data-nav="lore">Bách Khoa &amp; Quy Tắc</a>
+        <a href="#/doc/truyen-ky-thanh-linh/1" class="nav-link" id="nav-continue" data-nav="read">Đọc Tiếp</a>
+        <button type="button" class="nav-link nav-chatbot-btn" id="nav-open-chatbot" data-nav="chatbot">Thiên Đạo Thánh Linh</button>
       </nav>
 
       <div class="header-actions">
         <button type="button" class="btn-search-trigger" id="btn-open-search" title="Tìm kiếm toàn văn (Ctrl+K)">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
-          <span class="search-placeholder">Tìm 500 chương, chú giải...</span>
+          <span class="search-placeholder">Tìm 2.500 chương, chú giải...</span>
           <kbd>Ctrl K</kbd>
         </button>
         <button type="button" class="icon-btn" id="btn-open-bookmarks" title="Dấu trang đã lưu" aria-label="Dấu trang">
@@ -53,13 +53,12 @@
 
     <div class="mobile-nav-drawer" id="mobile-nav-drawer" hidden>
       <a href="#/" class="mobile-nav-link" data-nav="portal">Trang Chủ</a>
-      <a href="#/truyen/truyen-ky-thanh-linh" class="mobile-nav-link" data-nav="novel">Truyền Kỳ Thánh Linh (500 Ch.)</a>
-      <a href="#/doc/1" class="mobile-nav-link" id="mobile-nav-continue" data-nav="read">Đọc Tiếp</a>
-      <a href="#/sap-ra-mat" class="mobile-nav-link" data-nav="upcoming">Dự Án Sắp Ra Mắt (Hoang Tổ · Tổ Long)</a>
-      <a href="#/muc-luc" class="mobile-nav-link" data-nav="toc">Mục Lục 500 Chương</a>
-      <a href="#/chu-giai" class="mobile-nav-link" data-nav="glossary">Từ Điển Chú Giải</a>
-      <a href="#/dai-cuong" class="mobile-nav-link" data-nav="outline">Đại Cương 2.000 Chương</a>
-      <a href="#/thu-vien/00" class="mobile-nav-link" data-nav="lore">Thư Viện Tiên Vực (00–07)</a>
+      <a href="#/kho-truyen" class="mobile-nav-link" data-nav="library">Kho Truyện</a>
+      <a href="#/thu-vien/00" class="mobile-nav-link" data-nav="lore">Bách Khoa &amp; Quy Tắc (00–07)</a>
+      <a href="#/chu-giai/truyen-ky-thanh-linh" class="mobile-nav-link" data-nav="glossary">Từ Điển Chú Giải</a>
+      <a href="#/dai-cuong/truyen-ky-thanh-linh" class="mobile-nav-link" data-nav="outline">Đại Cương Vũ Trụ</a>
+      <a href="#/doc/truyen-ky-thanh-linh/1" class="mobile-nav-link" id="mobile-nav-continue" data-nav="read">Đọc Tiếp</a>
+      <button type="button" class="mobile-nav-link mobile-nav-chatbot" id="mobile-open-chatbot" data-nav="chatbot">Hỏi Thiên Đạo Thánh Linh</button>
     </div>
   </header>
 
@@ -68,15 +67,15 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-left">
-        <img src="assets/logo.svg?v=20261211" alt="Thánh Linh Thư Viện" class="footer-logo-img">
+        <img src="assets/logo.svg?v=20261217b" alt="Thánh Linh Thư Viện" class="footer-logo-img">
       </div>
       <div class="footer-links">
         <a href="#/">Trang Chủ</a>
-        <a href="#/truyen/truyen-ky-thanh-linh">Truyền Kỳ Thánh Linh</a>
-        <a href="#/sap-ra-mat/hoang-to">Hoang Tổ</a>
-        <a href="#/sap-ra-mat/to-long">Tổ Long</a>
-        <a href="#/dai-cuong">Đại Cương 2.000</a>
-        <a href="#/thu-vien/00">Bách Khoa 00–07</a>
+        <a href="#/kho-truyen">Kho Truyện</a>
+        <a href="#/dai-cuong/truyen-ky-thanh-linh">Đại Cương</a>
+        <a href="#/chu-giai/truyen-ky-thanh-linh">Từ Điển Chú Giải</a>
+        <a href="#/thu-vien/00">Bách Khoa &amp; Quy Tắc</a>
+        <button type="button" class="footer-link-btn" id="footer-open-chatbot">Thiên Đạo Thánh Linh</button>
       </div>
     </div>
   </footer>
@@ -196,13 +195,13 @@
     </div>
     <div class="search-scopes" id="search-scopes">
       <button type="button" class="scope-chip active" data-scope="all">Tất cả</button>
-      <button type="button" class="scope-chip" data-scope="chapters">500 Chương</button>
+      <button type="button" class="scope-chip" data-scope="chapters">2.500 Chương</button>
       <button type="button" class="scope-chip" data-scope="glossary">Chú Giải</button>
       <button type="button" class="scope-chip" data-scope="lore">Đại Cương &amp; Thư Viện</button>
-      <button type="button" class="scope-chip deep-load-btn" id="btn-deep-load-search">Nạp toàn văn 50 phần</button>
+      <button type="button" class="scope-chip deep-load-btn" id="btn-deep-load-search">Nạp toàn văn (250 phần)</button>
     </div>
     <div class="search-results" id="search-results">
-      <div class="search-empty">Gõ ít nhất 2 ký tự để tìm tiêu đề 500 chương, toàn bộ Chú Giải Tiên Vực, 2 dự án sắp ra mắt, Đại Cương 2.000 chương và Thư Viện 00–07.</div>
+      <div class="search-empty">Gõ ít nhất 2 ký tự để tìm tiêu đề 2.500 chương, toàn bộ Chú Giải, Đại Cương, Tổ Long và Thư Viện 00–07.</div>
     </div>
   </section>
 
@@ -237,19 +236,44 @@
     <div class="tts-options-panel" id="tts-options-panel" hidden>
       <div class="tts-options-grid">
         <div class="tts-opt-group tts-opt-wide">
-          <label for="tts-voice-select">Giọng đọc trên thiết bị</label>
-          <select id="tts-voice-select" aria-label="Chọn giọng đọc"></select>
+          <label>Sắc thái giọng kể chuyện</label>
+          <div class="tts-preset-pills" id="tts-preset-choices">
+            <button type="button" data-tts-preset="natural" class="active">Tự Nhiên</button>
+            <button type="button" data-tts-preset="male_deep">Nam Trầm</button>
+            <button type="button" data-tts-preset="female_soft">Nữ Dịu</button>
+            <button type="button" data-tts-preset="youth_action">Hào Hùng</button>
+            <button type="button" data-tts-preset="ancient_narrator">Cổ Phong</button>
+            <button type="button" data-tts-preset="fast_binge">Đọc Nhanh</button>
+          </div>
+        </div>
+
+        <div class="tts-opt-group tts-opt-wide">
+          <label for="tts-voice-select">Giọng đọc trên thiết bị (PC &amp; Điện thoại)</label>
+          <div class="tts-voice-row">
+            <select id="tts-voice-select" aria-label="Chọn giọng đọc"></select>
+            <button type="button" class="tts-chip-btn" id="tts-btn-test-voice" title="Nghe thử giọng hiện tại">Nghe thử</button>
+            <button type="button" class="tts-chip-btn" id="tts-btn-reload-voices" title="Tải lại danh sách giọng trên thiết bị">Tải lại</button>
+          </div>
           <p class="tts-voice-hint" id="tts-voice-hint" hidden></p>
         </div>
 
         <div class="tts-opt-group">
-          <label for="tts-rate-range">Tốc độ đọc: <strong id="tts-rate-val">1.00x</strong></label>
-          <input type="range" id="tts-rate-range" min="0.6" max="2.0" step="0.05" value="1.0">
+          <label for="tts-rate-range">Tốc độ đọc: <strong id="tts-rate-val">1.05x</strong></label>
+          <input type="range" id="tts-rate-range" min="0.6" max="2.2" step="0.05" value="1.05">
         </div>
 
         <div class="tts-opt-group">
           <label for="tts-pitch-range">Cao độ giọng: <strong id="tts-pitch-val">1.00</strong></label>
-          <input type="range" id="tts-pitch-range" min="0.8" max="1.2" step="0.05" value="1.0">
+          <input type="range" id="tts-pitch-range" min="0.7" max="1.35" step="0.05" value="1.0">
+        </div>
+
+        <div class="tts-opt-group">
+          <label>Nhịp ngắt dấu</label>
+          <div class="seg-group" id="tts-pause-choices">
+            <button type="button" data-tts-pause="smooth" class="active">Liền mạch</button>
+            <button type="button" data-tts-pause="natural">Tự nhiên</button>
+            <button type="button" data-tts-pause="expressive">Diễn cảm</button>
+          </div>
         </div>
 
         <div class="tts-opt-group">
@@ -295,7 +319,51 @@
     </div>
   </section>
 
-  <script src="data/catalog.js?v=20261211"></script>
-  <script src="assets/app.js?v=20261211"></script>
+  <!-- Nút & Hộp Chatbot Thiên Đạo Thánh Linh -->
+  <button type="button" class="chatbot-fab" id="chatbot-fab" aria-label="Mở Thiên Đạo Thánh Linh" title="Hỏi Thiên Đạo Thánh Linh">
+    <span class="chatbot-fab-glyph" aria-hidden="true">☯</span>
+    <span class="chatbot-fab-label">Thiên Đạo</span>
+  </button>
+
+  <aside class="chatbot-panel" id="chatbot-panel" role="dialog" aria-label="Chatbot Thiên Đạo Thánh Linh" hidden>
+    <div class="chatbot-header">
+      <div class="chatbot-brand">
+        <span class="chatbot-seal" aria-hidden="true">☯</span>
+        <div>
+          <h3>Thiên Đạo Thánh Linh</h3>
+          <p class="chatbot-sub">Tra cứu nhân vật · Hành trình · Kết cục · Quy tắc</p>
+        </div>
+      </div>
+      <button type="button" class="icon-btn chatbot-close-btn" id="chatbot-close" aria-label="Đóng Thiên Đạo">×</button>
+    </div>
+
+    <div class="chatbot-controls">
+      <label class="chatbot-select-wrap">
+        <span>Chọn bộ truyện</span>
+        <select id="chatbot-novel-select" class="chatbot-select">
+          <option value="truyen-ky-thanh-linh">Truyền Kỳ Thánh Linh (2.000 Ch.)</option>
+          <option value="hoang-to">Hoang Tổ (500 Ch.)</option>
+          <option value="to-long">Tổ Long (Dự Án Thái Cổ)</option>
+          <option value="all">Toàn Bộ Vũ Trụ (Cả 3 Bộ)</option>
+        </select>
+      </label>
+      <label class="chatbot-spoiler-wrap" title="Ẩn mục Kết Cục đối với các nhân vật chính/cốt lõi nếu bạn đang đọc dở">
+        <input type="checkbox" id="chatbot-spoiler-toggle">
+        <span>Ẩn tiết lộ kết cục</span>
+      </label>
+    </div>
+
+    <div class="chatbot-messages" id="chatbot-messages" aria-live="polite"></div>
+
+    <div class="chatbot-chips" id="chatbot-chips"></div>
+
+    <form class="chatbot-input-bar" id="chatbot-form">
+      <input type="text" id="chatbot-input" class="chatbot-input" placeholder="Nhập tên nhân vật, quy tắc hoặc số chương (vd: Ch. 72)..." autocomplete="off">
+      <button type="submit" id="chatbot-send" class="btn btn-primary btn-sm">Thỉnh Giáo</button>
+    </form>
+  </aside>
+
+  <script src="data/catalog.js?v=20261217b"></script>
+  <script src="assets/app.js?v=20261217b"></script>
 </body>
 </html>
