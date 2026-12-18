@@ -7,7 +7,7 @@
   window.TTTL_CHATBOT_DB = window.TTTL_CHATBOT_DB || {};
 
   const STORAGE_KEY = "tttl_reader_state_v1";
-  const ASSET_VERSION = "20261217b";
+  const ASSET_VERSION = "20261217c";
   const DEFAULT_SLUG = "truyen-ky-thanh-linh";
   const CHATBOT_FILES = {
     "truyen-ky-thanh-linh": "data/chatbot-tttl.js",
@@ -4255,6 +4255,7 @@
     ],
     "hoang-to": [
       "Không Minh",
+      "12 cảnh giới Hoang Tổ",
       "Thẩm Thanh Y",
       "Thiết Sơn",
       "Mặc Thương",
