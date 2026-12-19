@@ -7,7 +7,7 @@
   window.TTTL_CHATBOT_DB = window.TTTL_CHATBOT_DB || {};
 
   const STORAGE_KEY = "tttl_reader_state_v1";
-  const ASSET_VERSION = "20261217c";
+  const ASSET_VERSION = "20261219";
   const DEFAULT_SLUG = "truyen-ky-thanh-linh";
   const CHATBOT_FILES = {
     "truyen-ky-thanh-linh": "data/chatbot-tttl.js",
@@ -949,7 +949,7 @@
       '<article class="product-card">' +
       '<span class="product-badge">Sản Phẩm 01 · Thư Viện Truyện</span>' +
       "<h3>Kho Tiểu Thuyết Đại Vũ Trụ</h3>" +
-      "<p>Ba trường thiên Tiên Hiệp thuần Việt 100%: <strong>Truyền Kỳ Thánh Linh</strong> (trọn bộ 2.000 chương), <strong>Hoang Tổ</strong> (500/1.500 chương) và dự án tiền truyện <strong>Tổ Long</strong> (~1.800 chương).</p>" +
+      "<p>Ba trường thiên Tiên Hiệp thuần Việt 100%: <strong>Truyền Kỳ Thánh Linh</strong> (trọn bộ 2.000 chương), <strong>Hoang Tổ</strong> (trọn bộ 1.500 chương) và dự án tiền truyện <strong>Tổ Long</strong> (~1.800 chương).</p>" +
       '<div class="product-card-actions">' +
       '<a href="#/kho-truyen" class="btn btn-primary btn-sm">Mở Kho Truyện →</a>' +
       '<a href="#/doc/truyen-ky-thanh-linh/1" class="btn btn-outline btn-sm">Đọc Ngay</a>' +
@@ -975,7 +975,7 @@
       '<article class="product-card">' +
       '<span class="product-badge">Sản Phẩm 04 · Bách Khoa Tam Giới</span>' +
       "<h3>Bách Khoa · Quy Tắc &amp; Chú Giải</h3>" +
-      "<p>Hệ thống 8 tập thiết lập gốc (00–07), quy tắc phân tầng Tam Giới (Hạ Giới, Thiên Lâm Thành, Thượng Giới bậc 8–9), thất giai phục trang và hơn 2.500 mục chú giải đan xen trong truyện.</p>" +
+      "<p>Hệ thống 8 tập thiết lập gốc (00–07), quy tắc phân tầng Tam Giới (Hạ Giới, Thiên Lâm Thành, Thượng Giới bậc 8–9), thất giai phục trang và hơn 3.800 mục chú giải đan xen trong truyện.</p>" +
       '<div class="product-card-actions">' +
       '<a href="#/thu-vien/00" class="btn btn-outline btn-sm">Mở Bách Khoa 00–07 →</a>' +
       '<a href="#/chu-giai/truyen-ky-thanh-linh" class="btn btn-outline btn-sm">Từ Điển Chú Giải</a>' +
@@ -984,7 +984,7 @@
       "</section>" +
       '<div class="section-heading"><h2>Tác Phẩm Tiêu Biểu · Bộ Đầu Tay Hoàn Thành</h2><a href="#/kho-truyen">Xem toàn bộ Kho Truyện →</a></div>' +
       renderBookCardHtml(tttl, true) +
-      '<div class="section-heading"><h2>Tác Phẩm Đang Phát Hành · Khởi Nguồn Hoang Phẩm</h2><a href="#/truyen/hoang-to">Mở trang truyện Hoang Tổ →</a></div>' +
+      '<div class="section-heading"><h2>Tác Phẩm Hoàn Thành · Khởi Nguồn Hoang Phẩm (1.500 Chương)</h2><a href="#/truyen/hoang-to">Mở trang truyện Hoang Tổ →</a></div>' +
       renderBookCardHtml(hoangTo, false) +
       '<div class="section-heading"><h2>Dự Án Sắp Ra Mắt · Kỷ Nguyên Thái Cổ</h2><a href="#/sap-ra-mat/to-long">Xem chi tiết Tổ Long →</a></div>' +
       '<section class="poster-grid ' +
@@ -995,10 +995,10 @@
       '<div class="section-heading"><h2>Bản Đồ Liên Kết Vũ Trụ Thánh Linh</h2><span>Ba tác phẩm · Một mạch cội nguồn</span></div>' +
       '<section class="universe-grid">' +
       '<article class="universe-node is-current">' +
-      '<div class="universe-era">Vị Diện Lớn Hơn · 500 Chương Đã Đăng</div>' +
+      '<div class="universe-era">Vị Diện Lớn Hơn · Hoàn Thành 1.500 Chương</div>' +
       "<h4>Hoang Tổ (Không Minh)</h4>" +
       "<p>Thiên kiêu chi tử đẹp nhất cả ba bộ truyện, giữ diện mạo thanh niên tuấn tú chưa ngoài 20 tuổi suốt tới đỉnh cao, đạp thiên từ Hỗn Độn thập tử nhất sinh để khai sáng công pháp, võ kỹ bậc Hoang Phẩm.</p>" +
-      '<a href="#/doc/hoang-to/1" class="glossary-ch-link">Đọc Hoang Tổ ngay (500 Ch.) →</a>' +
+      '<a href="#/doc/hoang-to/1" class="glossary-ch-link">Đọc Hoang Tổ ngay (1.500 Ch.) →</a>' +
       "</article>" +
       '<article class="universe-node">' +
       '<div class="universe-era">Kỷ Nguyên Trước · Thái Cổ</div>' +
@@ -1019,11 +1019,11 @@
       "<h4>Từ Điển Chú Giải (" +
       st.totalGlossary.toLocaleString("vi-VN") +
       " Mục)</h4>" +
-      "<p>Tra cứu trọn bộ Chú Giải Tiên Vực và Chú Giải Hoang Đạo lồng ghép xuyên suốt 2.500 chương truyện.</p>" +
+      "<p>Tra cứu trọn bộ Chú Giải Tiên Vực và Chú Giải Hoang Đạo lồng ghép xuyên suốt 3.500 chương truyện.</p>" +
       "</a>" +
       '<a href="#/dai-cuong/truyen-ky-thanh-linh" class="vault-card">' +
       "<h4>Đại Cương Cả Hai Bộ Truyện</h4>" +
-      "<p>Dàn ý trọn bộ 20 Quyển Truyền Kỳ Thánh Linh (2.000 chương) và 15 Quyển Hoang Tổ (500 chương đầu chi tiết).</p>" +
+      "<p>Dàn ý trọn bộ 20 Quyển Truyền Kỳ Thánh Linh (2.000 chương) và 15 Quyển Hoang Tổ (1.500 chương trọn bộ).</p>" +
       "</a>" +
       '<a href="#/thu-vien/00" class="vault-card">' +
       "<h4>Bách Khoa &amp; Quy Tắc (Tập 00–07)</h4>" +
@@ -1046,7 +1046,6 @@
     const upcoming = CATALOG.upcomingNovels || [];
 
     const showCompleted = libraryFilter === "all" || libraryFilter === "completed";
-    const showOngoing = libraryFilter === "all" || libraryFilter === "ongoing";
     const showUpcoming = libraryFilter === "all" || libraryFilter === "upcoming";
 
     const postersHtml = upcoming
@@ -1122,16 +1121,13 @@
       "</section>" +
       '<div class="library-filter-bar" role="group" aria-label="Lọc trạng thái truyện">' +
       filterBtn("all", "Tất Cả (3 Bộ)") +
-      filterBtn("completed", "Đã Hoàn Thành (1)") +
-      filterBtn("ongoing", "Đang Phát Hành (1)") +
+      filterBtn("completed", "Đã Hoàn Thành (2)") +
       filterBtn("upcoming", "Sắp Ra Mắt (1)") +
       "</div>" +
       (showCompleted
         ? '<div class="section-heading"><h2>Đã Hoàn Thành · 2.000 Chương</h2><a href="#/truyen/truyen-ky-thanh-linh">Mở trang Truyền Kỳ Thánh Linh →</a></div>' +
-          renderBookCardHtml(tttl, true)
-        : "") +
-      (showOngoing
-        ? '<div class="section-heading"><h2>Đang Phát Hành · 500/1.500 Chương</h2><a href="#/truyen/hoang-to">Mở trang Hoang Tổ →</a></div>' +
+          renderBookCardHtml(tttl, true) +
+          '<div class="section-heading"><h2>Đã Hoàn Thành · 1.500 Chương</h2><a href="#/truyen/hoang-to">Mở trang Hoang Tổ →</a></div>' +
           renderBookCardHtml(hoangTo, false)
         : "") +
       (showUpcoming
@@ -1481,7 +1477,7 @@
       '<div class="breadcrumb"><a href="#/">Trang Chủ</a> <span>›</span> <span>Dự Án Sắp Ra Mắt</span></div>' +
       '<div class="doc-paper" style="margin-bottom:20px">' +
       '<h1 style="margin:0 0 8px;font-family:Lora,serif;font-size:26px">Dự Án Sắp Ra Mắt Trong Đại Vũ Trụ Thánh Linh</h1>' +
-      '<p class="muted-text" style="margin:0">Tiền truyện kỷ nguyên Thái Cổ đang chuẩn bị ra mắt tiếp nối <strong>Truyền Kỳ Thánh Linh</strong> (2.000 chương) và <strong>Hoang Tổ</strong> (500 chương).</p>' +
+      '<p class="muted-text" style="margin:0">Tiền truyện kỷ nguyên Thái Cổ đang chuẩn bị ra mắt tiếp nối <strong>Truyền Kỳ Thánh Linh</strong> (2.000 chương) và <strong>Hoang Tổ</strong> (1.500 chương).</p>' +
       "</div>" +
       '<div class="poster-grid ' +
       (upcoming.length === 1 ? "is-single" : "") +
@@ -1547,7 +1543,7 @@
       '<div class="book-actions" style="margin-top:22px">' +
       '<a href="#/doc/truyen-ky-thanh-linh/223" class="btn btn-outline">Đọc Nghịch Lân Tổ Long Tại TTTL Ch. 223 →</a>' +
       '<a href="#/truyen/truyen-ky-thanh-linh" class="btn btn-primary">Đọc Truyền Kỳ Thánh Linh (2.000 Ch.)</a>' +
-      '<a href="#/truyen/hoang-to" class="btn btn-outline">Đọc Hoang Tổ (500 Ch.)</a>' +
+      '<a href="#/truyen/hoang-to" class="btn btn-outline">Đọc Hoang Tổ (1.500 Ch.)</a>' +
       "</div>" +
       "</div>" +
       "</section>";
@@ -2276,7 +2272,7 @@
         html +=
           '<div class="search-group-title">Chương Truyện (Đã nạp toàn văn ' +
           countLoadedPartsAll() +
-          "/250 phần)</div>";
+          "/350 phần)</div>";
         html += chHits
           .map(({ nov, ch, plain }) => {
             const snippet = plain
@@ -2387,7 +2383,7 @@
     resEl.innerHTML =
       totalHits > 0
         ? html
-        : '<div class="search-empty">Chưa thấy kết quả trong phần đã nạp. Hãy bấm <strong>Nạp toàn văn (250 phần)</strong> ở trên nếu muốn dò từng câu thoại trong đủ 2.500 chương.</div>';
+        : '<div class="search-empty">Chưa thấy kết quả trong phần đã nạp. Hãy bấm <strong>Nạp toàn văn (350 phần)</strong> ở trên nếu muốn dò từng câu thoại trong đủ 3.500 chương.</div>';
   }
 
   /* Router */
@@ -2656,7 +2652,7 @@
         deepLoadBtn.textContent = "Đang nạp (" + done + "/" + total + ")...";
       })
         .then(() => {
-          deepLoadBtn.textContent = "Đã nạp đủ 250 phần ✓";
+          deepLoadBtn.textContent = "Đã nạp đủ 350 phần ✓";
           deepLoadBtn.classList.add("done");
           if (globalSearchInput.value.trim().length >= 2) {
             runGlobalSearch(globalSearchInput.value);
